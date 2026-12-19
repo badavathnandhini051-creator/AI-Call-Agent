@@ -170,8 +170,6 @@ http://127.0.0.1:5000/dashboard
 
 A demonstration video showing the AI Call Agent's two-way voice interaction and booking workflow will be added here.
 
-[▶ Watch AI Call Agent Demo](https://github.com/badavathnandhini051-creator/AI-Call-Agent/commit/0a8adc2cd576a883f754b49251750cf2bea5c8b8
-)
 ## 👩‍💻 Developer
 
 **Badavath Nandhini**
